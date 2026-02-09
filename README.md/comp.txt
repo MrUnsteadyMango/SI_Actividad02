@@ -1,0 +1,6 @@
+# Limpieza y compilación
+Remove-Item -Recurse -Force out -ErrorAction SilentlyContinue
+javac -d out -cp "lib/jade.jar" src/*.java
+
+# Ejecución (usa nombres que coincidan con tu código actual)
+java -cp "out;lib/jade.jar" jade.Boot -gui -agents "Cliente1:ClienteAgent;Viajes:AgenteViajes;ProveedorVuelos:ProveedorVuelosAgent;ProveedorHoteles:ProveedorHotelesAgent"
